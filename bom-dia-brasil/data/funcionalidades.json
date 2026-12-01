@@ -1,0 +1,6 @@
+[
+  { "id": 1, "titulo": "Login", "descricao": "Acesso com usuário e senha, com validação dos campos." },
+  { "id": 2, "titulo": "Consulta de clima", "descricao": "Busca a temperatura, o clima e a umidade da cidade digitada." },
+  { "id": 3, "titulo": "Resultado", "descricao": "Mostra os dados do clima em uma tela própria." },
+  { "id": 4, "titulo": "Sobre", "descricao": "Apresenta o app, suas funcionalidades e tecnologias." }
+]

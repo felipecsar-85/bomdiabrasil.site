@@ -1,0 +1,4 @@
+[
+  { "id": 1, "nome": "Aluno", "usuario": "aluno", "senha": "1234" },
+  { "id": 2, "nome": "Professor", "usuario": "professor", "senha": "4321" }
+]
