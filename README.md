@@ -10,7 +10,7 @@ Objetivo: Apresentar um app funcional que possa mostrar as previsões do tempo
 
 Publico-alvo: Todos
 
-Funcionalidades: Fazer um app de previsão do tempo
+Funcionalidades: O Expo Snack roda React Native no navegador,  o projeto "Bom Dia Brasil" é um app com login/logout seguro, menu inferior (Início e Sobre) e fluxo de consulta com tela de resultados.
 
 Participação de cada integrante: Todos utilizaram IA para auxiliar 
 
